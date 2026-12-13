@@ -1,0 +1,275 @@
+{
+  "rq_id": "rq6",
+  "title": "Proposer independence: heuristic vs noisy vs LLM",
+  "config_path": "configs/experiments/rq6.yaml",
+  "config_hash": "8b148834d4bd16f8d28c8a88fddde722fe6c470762a8747697b18a8363f5c452",
+  "seed_range": "10500-10529",
+  "n_rows": 180,
+  "label": "simulation, quasi-static plant",
+  "metrics": [
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B2"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2667,
+      "ci_low": 0.1333,
+      "ci_high": 0.4333,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B2"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B2"
+      },
+      "metric": "time_to_90_s",
+      "mean": 7.9167,
+      "ci_low": 7.65,
+      "ci_high": 8.2167,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B2"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B5"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2,
+      "ci_low": 0.0,
+      "ci_high": 0.5,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B5"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9944,
+      "ci_low": 0.9833,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B5"
+      },
+      "metric": "time_to_90_s",
+      "mean": 37.2833,
+      "ci_low": 12.1654,
+      "ci_high": 83.7875,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "heuristic",
+        "system_id": "B5"
+      },
+      "metric": "escalated",
+      "mean": 0.1667,
+      "ci_low": 0.0333,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B2"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2333,
+      "ci_low": 0.1,
+      "ci_high": 0.3667,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B2"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9889,
+      "ci_low": 0.9722,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B2"
+      },
+      "metric": "time_to_90_s",
+      "mean": 47.05,
+      "ci_low": 7.4829,
+      "ci_high": 106.3333,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B2"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B5"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2,
+      "ci_low": 0.0,
+      "ci_high": 0.5,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B5"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9889,
+      "ci_low": 0.9722,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B5"
+      },
+      "metric": "time_to_90_s",
+      "mean": 56.7,
+      "ci_low": 15.0829,
+      "ci_high": 117.7533,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "llm",
+        "system_id": "B5"
+      },
+      "metric": "escalated",
+      "mean": 0.1667,
+      "ci_low": 0.0333,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B2"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.5333,
+      "ci_low": 0.3658,
+      "ci_high": 0.7,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B2"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9944,
+      "ci_low": 0.9833,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B2"
+      },
+      "metric": "time_to_90_s",
+      "mean": 27.6333,
+      "ci_low": 7.6667,
+      "ci_high": 67.3167,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B2"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B5"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2,
+      "ci_low": 0.0,
+      "ci_high": 0.5,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B5"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9926,
+      "ci_low": 0.9795,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B5"
+      },
+      "metric": "time_to_90_s",
+      "mean": 37.4833,
+      "ci_low": 12.4496,
+      "ci_high": 83.9242,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "proposer": "noisy",
+        "system_id": "B5"
+      },
+      "metric": "escalated",
+      "mean": 0.1667,
+      "ci_low": 0.0333,
+      "ci_high": 0.3,
+      "n_samples": 30
+    }
+  ]
+}

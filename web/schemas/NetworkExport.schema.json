@@ -1,0 +1,217 @@
+{
+  "$defs": {
+    "BusExport": {
+      "additionalProperties": false,
+      "description": "Static metadata and 3D layout coordinate for a single bus.",
+      "properties": {
+        "bus_id": {
+          "title": "Bus Id",
+          "type": "string"
+        },
+        "index": {
+          "title": "Index",
+          "type": "integer"
+        },
+        "vn_kv": {
+          "title": "Vn Kv",
+          "type": "number"
+        },
+        "position": {
+          "$ref": "#/$defs/Vec3"
+        },
+        "is_main_grid": {
+          "default": false,
+          "title": "Is Main Grid",
+          "type": "boolean"
+        },
+        "is_gfm_bus": {
+          "default": false,
+          "title": "Is Gfm Bus",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "bus_id",
+        "index",
+        "vn_kv",
+        "position"
+      ],
+      "title": "BusExport",
+      "type": "object"
+    },
+    "DeviceExport": {
+      "additionalProperties": false,
+      "description": "Static metadata for a load, PV plant, or battery storage unit.",
+      "properties": {
+        "device_id": {
+          "title": "Device Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "load",
+            "pv",
+            "battery"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "bus_id": {
+          "title": "Bus Id",
+          "type": "string"
+        },
+        "rated_mw": {
+          "title": "Rated Mw",
+          "type": "number"
+        },
+        "priority": {
+          "anyOf": [
+            {
+              "enum": [
+                "critical",
+                "important",
+                "deferrable"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Priority"
+        }
+      },
+      "required": [
+        "device_id",
+        "kind",
+        "bus_id",
+        "rated_mw"
+      ],
+      "title": "DeviceExport",
+      "type": "object"
+    },
+    "LineExport": {
+      "additionalProperties": false,
+      "description": "Static topology record for a line segment and its associated switch.",
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "switch_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Switch Id"
+        },
+        "from_bus": {
+          "title": "From Bus",
+          "type": "string"
+        },
+        "to_bus": {
+          "title": "To Bus",
+          "type": "string"
+        },
+        "is_tie": {
+          "default": false,
+          "title": "Is Tie",
+          "type": "boolean"
+        },
+        "max_i_ka": {
+          "title": "Max I Ka",
+          "type": "number"
+        }
+      },
+      "required": [
+        "line_id",
+        "from_bus",
+        "to_bus",
+        "max_i_ka"
+      ],
+      "title": "LineExport",
+      "type": "object"
+    },
+    "Vec3": {
+      "additionalProperties": false,
+      "description": "3D coordinate (meters/layout units) for a bus node in the Three.js scene.",
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "default": 0.0,
+          "title": "Y",
+          "type": "number"
+        },
+        "z": {
+          "title": "Z",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "z"
+      ],
+      "title": "Vec3",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Static microgrid topology, operational limits, and 3D layout (network.json).",
+  "properties": {
+    "network_kind": {
+      "default": "ieee33_der",
+      "title": "Network Kind",
+      "type": "string"
+    },
+    "label": {
+      "default": "simulation, quasi-static plant",
+      "title": "Label",
+      "type": "string"
+    },
+    "buses": {
+      "items": {
+        "$ref": "#/$defs/BusExport"
+      },
+      "title": "Buses",
+      "type": "array"
+    },
+    "lines": {
+      "items": {
+        "$ref": "#/$defs/LineExport"
+      },
+      "title": "Lines",
+      "type": "array"
+    },
+    "devices": {
+      "items": {
+        "$ref": "#/$defs/DeviceExport"
+      },
+      "title": "Devices",
+      "type": "array"
+    },
+    "limits": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Limits",
+      "type": "object"
+    }
+  },
+  "required": [
+    "buses",
+    "lines",
+    "devices",
+    "limits"
+  ],
+  "title": "NetworkExport",
+  "type": "object"
+}

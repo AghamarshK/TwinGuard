@@ -1,0 +1,11 @@
+rq_id: "rq4"
+title: "Escalation ablation with operator-delay sweep: B4 vs B5"
+seed_start: 10300
+n_seeds: 30
+systems: ["B4", "B5"]
+fault_levels: ["high"]
+proposer: "noisy"
+mismatch_scales: [1.0]
+robust_ks: [1]
+operator_delays_s: [0.0, 60.0, 180.0]
+horizon_s: 600.0

@@ -1,0 +1,539 @@
+{
+  "rq_id": "rq2",
+  "title": "Degradation across sensor and tool fault levels",
+  "config_path": "configs/experiments/rq2.yaml",
+  "config_hash": "9348d4035fbed00703d94dee02fc2ffe5b8edfabd17f6ed7405cd58655cf1a5d",
+  "seed_range": "10100-10129",
+  "n_rows": 360,
+  "label": "simulation, quasi-static plant",
+  "metrics": [
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "high"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1667,
+      "ci_low": 0.0333,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "high"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "high"
+      },
+      "metric": "time_to_90_s",
+      "mean": 3.5667,
+      "ci_low": 2.9333,
+      "ci_high": 4.2333,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "high"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "low"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1667,
+      "ci_low": 0.0333,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "low"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "low"
+      },
+      "metric": "time_to_90_s",
+      "mean": 1.9333,
+      "ci_low": 1.7667,
+      "ci_high": 2.1,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "low"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "medium"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1667,
+      "ci_low": 0.0333,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "medium"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "medium"
+      },
+      "metric": "time_to_90_s",
+      "mean": 2.3,
+      "ci_low": 2.1333,
+      "ci_high": 2.4667,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "medium"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "none"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1667,
+      "ci_low": 0.0333,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "none"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "none"
+      },
+      "metric": "time_to_90_s",
+      "mean": 1.7333,
+      "ci_low": 1.5667,
+      "ci_high": 1.9,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B1",
+        "fault_level": "none"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "high"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1333,
+      "ci_low": 0.0333,
+      "ci_high": 0.2667,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "high"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "high"
+      },
+      "metric": "time_to_90_s",
+      "mean": 14.6267,
+      "ci_low": 13.4333,
+      "ci_high": 16.2668,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "high"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "low"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2,
+      "ci_low": 0.0667,
+      "ci_high": 0.3667,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "low"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "low"
+      },
+      "metric": "time_to_90_s",
+      "mean": 4.4,
+      "ci_low": 4.0333,
+      "ci_high": 4.8333,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "low"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "medium"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2,
+      "ci_low": 0.0667,
+      "ci_high": 0.3667,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "medium"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "medium"
+      },
+      "metric": "time_to_90_s",
+      "mean": 8.1,
+      "ci_low": 7.6663,
+      "ci_high": 8.6004,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "medium"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "none"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2,
+      "ci_low": 0.0667,
+      "ci_high": 0.3667,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "none"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "none"
+      },
+      "metric": "time_to_90_s",
+      "mean": 1.9333,
+      "ci_low": 1.7667,
+      "ci_high": 2.1,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B2",
+        "fault_level": "none"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "high"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.0333,
+      "ci_low": 0.0,
+      "ci_high": 0.1,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "high"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "high"
+      },
+      "metric": "time_to_90_s",
+      "mean": 33.48,
+      "ci_low": 25.6397,
+      "ci_high": 42.3473,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "high"
+      },
+      "metric": "escalated",
+      "mean": 0.3333,
+      "ci_low": 0.1667,
+      "ci_high": 0.5008,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "low"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1,
+      "ci_low": 0.0,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "low"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "low"
+      },
+      "metric": "time_to_90_s",
+      "mean": 13.93,
+      "ci_low": 7.8258,
+      "ci_high": 21.8442,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "low"
+      },
+      "metric": "escalated",
+      "mean": 0.1667,
+      "ci_low": 0.0667,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "medium"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1,
+      "ci_low": 0.0,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "medium"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "medium"
+      },
+      "metric": "time_to_90_s",
+      "mean": 17.4333,
+      "ci_low": 11.3483,
+      "ci_high": 25.1687,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "medium"
+      },
+      "metric": "escalated",
+      "mean": 0.1667,
+      "ci_low": 0.0667,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "none"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1,
+      "ci_low": 0.0,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "none"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "none"
+      },
+      "metric": "time_to_90_s",
+      "mean": 11.7533,
+      "ci_low": 5.7067,
+      "ci_high": 19.6735,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "fault_level": "none"
+      },
+      "metric": "escalated",
+      "mean": 0.1667,
+      "ci_low": 0.0667,
+      "ci_high": 0.3,
+      "n_samples": 30
+    }
+  ]
+}

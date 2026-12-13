@@ -1,0 +1,15 @@
+level: "none"
+sensors:
+  noise_sigma_v_pu: 0.0
+  noise_sigma_p_mw: 0.0
+  dropout_prob: 0.0
+  stuck_at_prob: 0.0
+  stuck_at_duration_steps: 0
+  bias_v_pu: 0.0
+  delay_s: 0.0
+tools:
+  timeout_prob: 0.0
+  stale_prob: 0.0
+  contradictory_prob: 0.0
+  silent_failure_prob: 0.0
+  base_latency_s: 0.2

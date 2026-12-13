@@ -1,0 +1,42 @@
+{
+  "additionalProperties": false,
+  "description": "Single executable recovery step proposed for the microgrid.",
+  "properties": {
+    "kind": {
+      "enum": [
+        "switch",
+        "dispatch",
+        "shed"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "target_id": {
+      "title": "Target Id",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        }
+      ],
+      "title": "Value"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind",
+    "target_id",
+    "value",
+    "reason"
+  ],
+  "title": "Action",
+  "type": "object"
+}

@@ -1,0 +1,363 @@
+{
+  "rq_id": "rq5",
+  "title": "Sensitivity to twin mismatch magnitude and robust sample count K",
+  "config_path": "configs/experiments/rq5.yaml",
+  "config_hash": "426f76ac6b18138b2fd48fc92d0dab3fc1958db6070b883e35b2994b6ba35c2c",
+  "seed_range": "10400-10424",
+  "n_rows": 200,
+  "label": "simulation, quasi-static plant",
+  "metrics": [
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.98,
+      "ci_low": 0.9599,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 92.9,
+      "ci_low": 24.5365,
+      "ci_high": 169.7915,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.0
+      },
+      "metric": "escalated",
+      "mean": 0.24,
+      "ci_low": 0.08,
+      "ci_high": 0.44,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.5
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.04,
+      "ci_low": 0.0,
+      "ci_high": 0.12,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.5
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9866,
+      "ci_low": 0.9666,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.5
+      },
+      "metric": "time_to_90_s",
+      "mean": 69.68,
+      "ci_low": 19.157,
+      "ci_high": 138.9115,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 0.5
+      },
+      "metric": "escalated",
+      "mean": 0.24,
+      "ci_low": 0.08,
+      "ci_high": 0.44,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.04,
+      "ci_low": 0.0,
+      "ci_high": 0.12,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9866,
+      "ci_low": 0.9666,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 71.9,
+      "ci_low": 21.536,
+      "ci_high": 140.6245,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.0
+      },
+      "metric": "escalated",
+      "mean": 0.28,
+      "ci_low": 0.12,
+      "ci_high": 0.44,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.5
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.04,
+      "ci_low": 0.0,
+      "ci_high": 0.12,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.5
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9866,
+      "ci_low": 0.9666,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.5
+      },
+      "metric": "time_to_90_s",
+      "mean": 74.08,
+      "ci_low": 23.276,
+      "ci_high": 143.767,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 1,
+        "mismatch_scale": 1.5
+      },
+      "metric": "escalated",
+      "mean": 0.32,
+      "ci_low": 0.16,
+      "ci_high": 0.52,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.98,
+      "ci_low": 0.9599,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 92.9,
+      "ci_low": 24.5365,
+      "ci_high": 169.7915,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.0
+      },
+      "metric": "escalated",
+      "mean": 0.24,
+      "ci_low": 0.08,
+      "ci_high": 0.44,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.5
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.5
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.98,
+      "ci_low": 0.9599,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.5
+      },
+      "metric": "time_to_90_s",
+      "mean": 92.9,
+      "ci_low": 24.5365,
+      "ci_high": 169.7915,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 0.5
+      },
+      "metric": "escalated",
+      "mean": 0.24,
+      "ci_low": 0.08,
+      "ci_high": 0.44,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.98,
+      "ci_low": 0.9599,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 97.34,
+      "ci_low": 29.0975,
+      "ci_high": 172.143,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.0
+      },
+      "metric": "escalated",
+      "mean": 0.32,
+      "ci_low": 0.16,
+      "ci_high": 0.48,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.5
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.5
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.98,
+      "ci_low": 0.9599,
+      "ci_high": 1.0,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.5
+      },
+      "metric": "time_to_90_s",
+      "mean": 99.52,
+      "ci_low": 31.277,
+      "ci_high": 174.1835,
+      "n_samples": 25
+    },
+    {
+      "group": {
+        "robust_k": 3,
+        "mismatch_scale": 1.5
+      },
+      "metric": "escalated",
+      "mean": 0.36,
+      "ci_low": 0.16,
+      "ci_high": 0.56,
+      "n_samples": 25
+    }
+  ]
+}

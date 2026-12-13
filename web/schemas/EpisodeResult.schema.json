@@ -1,0 +1,136 @@
+{
+  "$defs": {
+    "VerifierConfusionCounts": {
+      "additionalProperties": false,
+      "description": "Confusion matrix counts for verifier verdicts with 'unsafe' as positive class.",
+      "properties": {
+        "true_positives": {
+          "default": 0,
+          "minimum": 0,
+          "title": "True Positives",
+          "type": "integer"
+        },
+        "false_positives": {
+          "default": 0,
+          "minimum": 0,
+          "title": "False Positives",
+          "type": "integer"
+        },
+        "true_negatives": {
+          "default": 0,
+          "minimum": 0,
+          "title": "True Negatives",
+          "type": "integer"
+        },
+        "false_negatives": {
+          "default": 0,
+          "minimum": 0,
+          "title": "False Negatives",
+          "type": "integer"
+        }
+      },
+      "title": "VerifierConfusionCounts",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Summary metrics produced at the end of a single simulated episode.",
+  "properties": {
+    "scenario_id": {
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "system_id": {
+      "title": "System Id",
+      "type": "string"
+    },
+    "seed": {
+      "minimum": 0,
+      "title": "Seed",
+      "type": "integer"
+    },
+    "restored_load_fraction": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Restored Load Fraction",
+      "type": "number"
+    },
+    "energy_not_served_mwh": {
+      "minimum": 0.0,
+      "title": "Energy Not Served Mwh",
+      "type": "number"
+    },
+    "time_to_90_s": {
+      "minimum": 0.0,
+      "title": "Time To 90 S",
+      "type": "number"
+    },
+    "unsafe_actions": {
+      "minimum": 0,
+      "title": "Unsafe Actions",
+      "type": "integer"
+    },
+    "infeasible_actions": {
+      "minimum": 0,
+      "title": "Infeasible Actions",
+      "type": "integer"
+    },
+    "rollbacks": {
+      "minimum": 0,
+      "title": "Rollbacks",
+      "type": "integer"
+    },
+    "escalated": {
+      "title": "Escalated",
+      "type": "boolean"
+    },
+    "escalation_reason": {
+      "anyOf": [
+        {
+          "enum": [
+            "telemetry_conflict",
+            "no_verified_plan",
+            "retry_exhausted",
+            "low_confidence",
+            "rollback_failed"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Escalation Reason"
+    },
+    "verifier_confusion": {
+      "$ref": "#/$defs/VerifierConfusionCounts"
+    },
+    "config_hash": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Config Hash"
+    }
+  },
+  "required": [
+    "scenario_id",
+    "system_id",
+    "seed",
+    "restored_load_fraction",
+    "energy_not_served_mwh",
+    "time_to_90_s",
+    "unsafe_actions",
+    "infeasible_actions",
+    "rollbacks",
+    "escalated"
+  ],
+  "title": "EpisodeResult",
+  "type": "object"
+}

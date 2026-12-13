@@ -1,0 +1,80 @@
+{
+  "additionalProperties": false,
+  "description": "Validated payload accepted by POST /api/runs to launch a live episode.",
+  "properties": {
+    "seed": {
+      "default": 10002,
+      "minimum": 0,
+      "title": "Seed",
+      "type": "integer"
+    },
+    "system_id": {
+      "default": "B5",
+      "enum": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "title": "System Id",
+      "type": "string"
+    },
+    "fault_type": {
+      "default": "line_fault",
+      "enum": [
+        "line_fault",
+        "breaker_failure",
+        "pv_trip",
+        "battery_derate",
+        "grid_loss"
+      ],
+      "title": "Fault Type",
+      "type": "string"
+    },
+    "fault_level": {
+      "default": "medium",
+      "enum": [
+        "none",
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Fault Level",
+      "type": "string"
+    },
+    "proposer": {
+      "default": "noisy",
+      "enum": [
+        "heuristic",
+        "noisy",
+        "llm"
+      ],
+      "title": "Proposer",
+      "type": "string"
+    },
+    "mismatch_scale": {
+      "default": 1.0,
+      "maximum": 3.0,
+      "minimum": 0.0,
+      "title": "Mismatch Scale",
+      "type": "number"
+    },
+    "robust_k": {
+      "default": 1,
+      "maximum": 7,
+      "minimum": 1,
+      "title": "Robust K",
+      "type": "integer"
+    },
+    "operator_delay_s": {
+      "default": 60.0,
+      "maximum": 600.0,
+      "minimum": 0.0,
+      "title": "Operator Delay S",
+      "type": "number"
+    }
+  },
+  "title": "LiveRunRequest",
+  "type": "object"
+}

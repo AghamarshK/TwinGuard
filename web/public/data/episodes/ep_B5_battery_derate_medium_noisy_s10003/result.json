@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scen_battery_derate_bess_1_s10003",
+  "system_id": "B5",
+  "seed": 10003,
+  "restored_load_fraction": 1.0,
+  "energy_not_served_mwh": 0.0,
+  "time_to_90_s": 7.5,
+  "unsafe_actions": 0,
+  "infeasible_actions": 0,
+  "rollbacks": 0,
+  "escalated": false,
+  "escalation_reason": null,
+  "verifier_confusion": {
+    "true_positives": 0,
+    "false_positives": 0,
+    "true_negatives": 0,
+    "false_negatives": 0
+  },
+  "config_hash": "603f2180444c6720d65785595cb910b2dcac37f2674d2f02ee7425c706c59846"
+}

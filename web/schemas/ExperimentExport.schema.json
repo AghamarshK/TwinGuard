@@ -1,0 +1,108 @@
+{
+  "$defs": {
+    "MetricCIExport": {
+      "additionalProperties": false,
+      "description": "Aggregated metric row with 95% percentile bootstrap confidence interval.",
+      "properties": {
+        "group": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "integer"
+              }
+            ]
+          },
+          "title": "Group",
+          "type": "object"
+        },
+        "metric": {
+          "title": "Metric",
+          "type": "string"
+        },
+        "mean": {
+          "title": "Mean",
+          "type": "number"
+        },
+        "ci_low": {
+          "title": "Ci Low",
+          "type": "number"
+        },
+        "ci_high": {
+          "title": "Ci High",
+          "type": "number"
+        },
+        "n_samples": {
+          "title": "N Samples",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "group",
+        "metric",
+        "mean",
+        "ci_low",
+        "ci_high",
+        "n_samples"
+      ],
+      "title": "MetricCIExport",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Exported summary for one research question (experiments/<rq>.json).",
+  "properties": {
+    "rq_id": {
+      "title": "Rq Id",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "config_path": {
+      "title": "Config Path",
+      "type": "string"
+    },
+    "config_hash": {
+      "title": "Config Hash",
+      "type": "string"
+    },
+    "seed_range": {
+      "title": "Seed Range",
+      "type": "string"
+    },
+    "n_rows": {
+      "title": "N Rows",
+      "type": "integer"
+    },
+    "label": {
+      "default": "simulation, quasi-static plant",
+      "title": "Label",
+      "type": "string"
+    },
+    "metrics": {
+      "items": {
+        "$ref": "#/$defs/MetricCIExport"
+      },
+      "title": "Metrics",
+      "type": "array"
+    }
+  },
+  "required": [
+    "rq_id",
+    "title",
+    "config_path",
+    "config_hash",
+    "seed_range",
+    "n_rows",
+    "metrics"
+  ],
+  "title": "ExperimentExport",
+  "type": "object"
+}

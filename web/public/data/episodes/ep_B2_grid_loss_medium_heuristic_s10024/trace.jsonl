@@ -1,0 +1,7 @@
+{"episode_id":"ep_B2_grid_loss_medium_heuristic_s10024","time_s":3.0,"node":"Observe","event_type":"telemetry_read","payload":{"ok":true,"error":null,"read_count":1}}
+{"episode_id":"ep_B2_grid_loss_medium_heuristic_s10024","time_s":3.0,"node":"Estimate","event_type":"belief_updated","payload":{"conflicts":0,"unresolved":0,"next_node":"Diagnose"}}
+{"episode_id":"ep_B2_grid_loss_medium_heuristic_s10024","time_s":3.0,"node":"Diagnose","event_type":"diagnosis_result","payload":{"top_fault":"sw_main","confidence":0.85,"next_node":"Propose"}}
+{"episode_id":"ep_B2_grid_loss_medium_heuristic_s10024","time_s":3.0,"node":"Propose","event_type":"plan_proposed","payload":{"plan_id":"heur_0001","source":"heuristic","n_actions":1}}
+{"episode_id":"ep_B2_grid_loss_medium_heuristic_s10024","time_s":4.5,"node":"Execute","event_type":"command_sent","payload":{"step_index":0,"kind":"dispatch","target_id":"bess_1","value":0.5,"ok":true,"acknowledged":true,"error":null}}
+{"episode_id":"ep_B2_grid_loss_medium_heuristic_s10024","time_s":7.5,"node":"Confirm","event_type":"post_action_confirmed","payload":{"mismatch":false,"next_node":"Done","step_index":0}}
+{"episode_id":"ep_B2_grid_loss_medium_heuristic_s10024","time_s":7.5,"node":"Done","event_type":"episode_finished","payload":{"executed_steps":1}}

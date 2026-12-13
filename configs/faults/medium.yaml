@@ -1,0 +1,15 @@
+level: "medium"
+sensors:
+  noise_sigma_v_pu: 0.008
+  noise_sigma_p_mw: 0.025
+  dropout_prob: 0.06
+  stuck_at_prob: 0.04
+  stuck_at_duration_steps: 3
+  bias_v_pu: 0.006
+  delay_s: 2.5
+tools:
+  timeout_prob: 0.05
+  stale_prob: 0.08
+  contradictory_prob: 0.06
+  silent_failure_prob: 0.05
+  base_latency_s: 0.5

@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scen_breaker_failure_sw_line_28_s10011",
+  "system_id": "B2",
+  "seed": 10011,
+  "restored_load_fraction": 1.0,
+  "energy_not_served_mwh": 0.001689651426910842,
+  "time_to_90_s": 14.399999999999999,
+  "unsafe_actions": 0,
+  "infeasible_actions": 0,
+  "rollbacks": 0,
+  "escalated": false,
+  "escalation_reason": null,
+  "verifier_confusion": {
+    "true_positives": 0,
+    "false_positives": 0,
+    "true_negatives": 0,
+    "false_negatives": 0
+  },
+  "config_hash": "cf27428ef10d4d813353d0671843dd702d2812ec9d301fa30dd6fe6ac93580e7"
+}

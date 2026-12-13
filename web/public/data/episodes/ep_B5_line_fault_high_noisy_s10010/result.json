@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scen_line_fault_sw_line_5_s10010",
+  "system_id": "B5",
+  "seed": 10010,
+  "restored_load_fraction": 1.0,
+  "energy_not_served_mwh": 0.0,
+  "time_to_90_s": 23.8,
+  "unsafe_actions": 0,
+  "infeasible_actions": 0,
+  "rollbacks": 1,
+  "escalated": false,
+  "escalation_reason": null,
+  "verifier_confusion": {
+    "true_positives": 0,
+    "false_positives": 0,
+    "true_negatives": 0,
+    "false_negatives": 0
+  },
+  "config_hash": "6b2e35071020fb87606a909287f296388581c942af7780684ba08e8f3be73d3f"
+}

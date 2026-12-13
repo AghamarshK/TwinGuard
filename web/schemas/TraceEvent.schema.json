@@ -1,0 +1,36 @@
+{
+  "additionalProperties": false,
+  "description": "One JSONL trace record capturing an agent decision or state transition.",
+  "properties": {
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "time_s": {
+      "minimum": 0.0,
+      "title": "Time S",
+      "type": "number"
+    },
+    "node": {
+      "title": "Node",
+      "type": "string"
+    },
+    "event_type": {
+      "title": "Event Type",
+      "type": "string"
+    },
+    "payload": {
+      "additionalProperties": true,
+      "title": "Payload",
+      "type": "object"
+    }
+  },
+  "required": [
+    "episode_id",
+    "time_s",
+    "node",
+    "event_type"
+  ],
+  "title": "TraceEvent",
+  "type": "object"
+}

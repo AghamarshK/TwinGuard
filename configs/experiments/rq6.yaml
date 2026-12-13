@@ -1,0 +1,11 @@
+rq_id: "rq6"
+title: "Proposer independence: heuristic vs noisy vs LLM"
+seed_start: 10500
+n_seeds: 30
+systems: ["B2", "B5"]
+fault_levels: ["medium"]
+proposers: ["heuristic", "noisy", "llm"]
+mismatch_scales: [1.0]
+robust_ks: [1]
+operator_delays_s: [60.0]
+horizon_s: 600.0

@@ -1,0 +1,11 @@
+rq_id: "rq3"
+title: "Checkpoints and rollback ablation: B3 vs B5"
+seed_start: 10200
+n_seeds: 40
+systems: ["B3", "B5"]
+fault_levels: ["medium"]
+proposer: "noisy"
+mismatch_scales: [1.0]
+robust_ks: [1]
+operator_delays_s: [60.0]
+horizon_s: 600.0

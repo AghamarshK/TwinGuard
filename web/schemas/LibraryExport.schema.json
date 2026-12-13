@@ -1,0 +1,127 @@
+{
+  "$defs": {
+    "LibraryEntry": {
+      "additionalProperties": false,
+      "description": "Index card metadata for one curated episode inside library.json.",
+      "properties": {
+        "episode_id": {
+          "title": "Episode Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "pair_id": {
+          "title": "Pair Id",
+          "type": "string"
+        },
+        "scenario_id": {
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "system_id": {
+          "title": "System Id",
+          "type": "string"
+        },
+        "fault_type": {
+          "title": "Fault Type",
+          "type": "string"
+        },
+        "fault_target": {
+          "title": "Fault Target",
+          "type": "string"
+        },
+        "fault_level": {
+          "title": "Fault Level",
+          "type": "string"
+        },
+        "proposer": {
+          "title": "Proposer",
+          "type": "string"
+        },
+        "restored_load_fraction": {
+          "title": "Restored Load Fraction",
+          "type": "number"
+        },
+        "time_to_90_s": {
+          "title": "Time To 90 S",
+          "type": "number"
+        },
+        "unsafe_actions": {
+          "title": "Unsafe Actions",
+          "type": "integer"
+        },
+        "infeasible_actions": {
+          "title": "Infeasible Actions",
+          "type": "integer"
+        },
+        "rollbacks": {
+          "title": "Rollbacks",
+          "type": "integer"
+        },
+        "escalated": {
+          "title": "Escalated",
+          "type": "boolean"
+        },
+        "config_hash": {
+          "title": "Config Hash",
+          "type": "string"
+        },
+        "highlight_tags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Highlight Tags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "episode_id",
+        "title",
+        "pair_id",
+        "scenario_id",
+        "seed",
+        "system_id",
+        "fault_type",
+        "fault_target",
+        "fault_level",
+        "proposer",
+        "restored_load_fraction",
+        "time_to_90_s",
+        "unsafe_actions",
+        "infeasible_actions",
+        "rollbacks",
+        "escalated",
+        "config_hash"
+      ],
+      "title": "LibraryEntry",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Curated library manifest served at GET /api/library (library.json).",
+  "properties": {
+    "label": {
+      "default": "simulation, quasi-static plant",
+      "title": "Label",
+      "type": "string"
+    },
+    "episodes": {
+      "items": {
+        "$ref": "#/$defs/LibraryEntry"
+      },
+      "title": "Episodes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "episodes"
+  ],
+  "title": "LibraryExport",
+  "type": "object"
+}

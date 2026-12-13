@@ -1,0 +1,275 @@
+{
+  "rq_id": "rq4",
+  "title": "Escalation ablation with operator-delay sweep: B4 vs B5",
+  "config_path": "configs/experiments/rq4.yaml",
+  "config_hash": "5ad5a062930d8927fc252275c4498b2075242f40ce51fa9c1b94c4afcd272d16",
+  "seed_range": "10300-10329",
+  "n_rows": 180,
+  "label": "simulation, quasi-static plant",
+  "metrics": [
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 0.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.5,
+      "ci_low": 0.2,
+      "ci_high": 0.9,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 0.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9795,
+      "ci_low": 0.9601,
+      "ci_high": 0.9943,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 0.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 76.5733,
+      "ci_low": 19.069,
+      "ci_high": 135.8098,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 0.0
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 180.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.5,
+      "ci_low": 0.2,
+      "ci_high": 0.9,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 180.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9795,
+      "ci_low": 0.9601,
+      "ci_high": 0.9943,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 180.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 76.5733,
+      "ci_low": 19.069,
+      "ci_high": 135.8098,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 180.0
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 60.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.5,
+      "ci_low": 0.2,
+      "ci_high": 0.9,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 60.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9795,
+      "ci_low": 0.9601,
+      "ci_high": 0.9943,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 60.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 76.5733,
+      "ci_low": 19.069,
+      "ci_high": 135.8098,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B4",
+        "operator_delay_s": 60.0
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 0.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1,
+      "ci_low": 0.0,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 0.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9833,
+      "ci_low": 0.9666,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 0.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 72.7533,
+      "ci_low": 15.3827,
+      "ci_high": 132.8908,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 0.0
+      },
+      "metric": "escalated",
+      "mean": 0.3333,
+      "ci_low": 0.1667,
+      "ci_high": 0.5,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 180.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1,
+      "ci_low": 0.0,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 180.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9833,
+      "ci_low": 0.9666,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 180.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 126.7533,
+      "ci_low": 71.0622,
+      "ci_high": 192.7158,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 180.0
+      },
+      "metric": "escalated",
+      "mean": 0.3333,
+      "ci_low": 0.1667,
+      "ci_high": 0.5,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 60.0
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.1,
+      "ci_low": 0.0,
+      "ci_high": 0.3,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 60.0
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9833,
+      "ci_low": 0.9666,
+      "ci_high": 1.0,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 60.0
+      },
+      "metric": "time_to_90_s",
+      "mean": 90.7533,
+      "ci_low": 37.0335,
+      "ci_high": 155.5148,
+      "n_samples": 30
+    },
+    {
+      "group": {
+        "system_id": "B5",
+        "operator_delay_s": 60.0
+      },
+      "metric": "escalated",
+      "mean": 0.3333,
+      "ci_low": 0.1667,
+      "ci_high": 0.5,
+      "n_samples": 30
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "$defs": {
+    "Conflict": {
+      "additionalProperties": false,
+      "description": "Detected inconsistency across telemetry readings or physical rules.",
+      "properties": {
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "element_id": {
+          "title": "Element Id",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "resolved_by_reread",
+            "unresolved",
+            "suspected_bad_sensor"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "details": {
+          "title": "Details",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "element_id",
+        "category",
+        "details"
+      ],
+      "title": "Conflict",
+      "type": "object"
+    },
+    "FrameSnapshot": {
+      "additionalProperties": false,
+      "description": "One synchronized animation frame combining plant truth, belief, and twin preview.",
+      "properties": {
+        "frame_index": {
+          "minimum": 0,
+          "title": "Frame Index",
+          "type": "integer"
+        },
+        "time_s": {
+          "minimum": 0.0,
+          "title": "Time S",
+          "type": "number"
+        },
+        "node": {
+          "title": "Node",
+          "type": "string"
+        },
+        "event_type": {
+          "title": "Event Type",
+          "type": "string"
+        },
+        "summary": {
+          "default": "",
+          "title": "Summary",
+          "type": "string"
+        },
+        "fault_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fault Location"
+        },
+        "true_bus_voltages_pu": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "True Bus Voltages Pu",
+          "type": "object"
+        },
+        "true_line_loading_pct": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "True Line Loading Pct",
+          "type": "object"
+        },
+        "true_switch_states": {
+          "additionalProperties": {
+            "type": "boolean"
+          },
+          "title": "True Switch States",
+          "type": "object"
+        },
+        "true_battery_soc": {
+          "default": 0.65,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "True Battery Soc",
+          "type": "number"
+        },
+        "true_battery_power_mw": {
+          "default": 0.0,
+          "title": "True Battery Power Mw",
+          "type": "number"
+        },
+        "true_pv_output_mw": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "True Pv Output Mw",
+          "type": "object"
+        },
+        "true_unsupplied_loads": {
+          "items": {
+            "type": "string"
+          },
+          "title": "True Unsupplied Loads",
+          "type": "array"
+        },
+        "true_islands": {
+          "items": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "True Islands",
+          "type": "array"
+        },
+        "true_violations": {
+          "items": {
+            "$ref": "#/$defs/Violation"
+          },
+          "title": "True Violations",
+          "type": "array"
+        },
+        "belief_bus_voltages_pu": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Belief Bus Voltages Pu",
+          "type": "object"
+        },
+        "belief_switch_states": {
+          "additionalProperties": {
+            "type": "boolean"
+          },
+          "title": "Belief Switch States",
+          "type": "object"
+        },
+        "suspected_bad_sensors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Suspected Bad Sensors",
+          "type": "array"
+        },
+        "conflicts": {
+          "items": {
+            "$ref": "#/$defs/Conflict"
+          },
+          "title": "Conflicts",
+          "type": "array"
+        },
+        "twin_predicted_voltages_pu": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Twin Predicted Voltages Pu",
+          "type": "object"
+        },
+        "twin_passed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Twin Passed"
+        },
+        "twin_violations": {
+          "items": {
+            "$ref": "#/$defs/Violation"
+          },
+          "title": "Twin Violations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "frame_index",
+        "time_s",
+        "node",
+        "event_type"
+      ],
+      "title": "FrameSnapshot",
+      "type": "object"
+    },
+    "Violation": {
+      "additionalProperties": false,
+      "description": "Single safety or operational limit violation.",
+      "properties": {
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "element_id": {
+          "title": "Element Id",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "limit": {
+          "title": "Limit",
+          "type": "number"
+        }
+      },
+      "required": [
+        "kind",
+        "element_id",
+        "value",
+        "limit"
+      ],
+      "title": "Violation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Full frame sequence exported for one replayable episode (frames.json).",
+  "properties": {
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "label": {
+      "default": "simulation, quasi-static plant",
+      "title": "Label",
+      "type": "string"
+    },
+    "fault_type": {
+      "title": "Fault Type",
+      "type": "string"
+    },
+    "fault_target": {
+      "title": "Fault Target",
+      "type": "string"
+    },
+    "fault_level": {
+      "title": "Fault Level",
+      "type": "string"
+    },
+    "proposer": {
+      "title": "Proposer",
+      "type": "string"
+    },
+    "mismatch_scale": {
+      "title": "Mismatch Scale",
+      "type": "number"
+    },
+    "robust_k": {
+      "title": "Robust K",
+      "type": "integer"
+    },
+    "frames": {
+      "items": {
+        "$ref": "#/$defs/FrameSnapshot"
+      },
+      "title": "Frames",
+      "type": "array"
+    }
+  },
+  "required": [
+    "episode_id",
+    "fault_type",
+    "fault_target",
+    "fault_level",
+    "proposer",
+    "mismatch_scale",
+    "robust_k",
+    "frames"
+  ],
+  "title": "EpisodeFramesExport",
+  "type": "object"
+}

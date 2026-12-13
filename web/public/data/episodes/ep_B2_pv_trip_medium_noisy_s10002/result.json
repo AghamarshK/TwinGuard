@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scen_pv_trip_pv_1_s10002",
+  "system_id": "B2",
+  "seed": 10002,
+  "restored_load_fraction": 1.0,
+  "energy_not_served_mwh": 0.0,
+  "time_to_90_s": 7.5,
+  "unsafe_actions": 0,
+  "infeasible_actions": 0,
+  "rollbacks": 0,
+  "escalated": false,
+  "escalation_reason": null,
+  "verifier_confusion": {
+    "true_positives": 0,
+    "false_positives": 0,
+    "true_negatives": 0,
+    "false_negatives": 0
+  },
+  "config_hash": "10d194a019c9025a84f6bd2d82d6f1c417b08fafc946327032e6faff48abdc6c"
+}

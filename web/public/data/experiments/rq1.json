@@ -1,0 +1,131 @@
+{
+  "rq_id": "rq1",
+  "title": "B2 (unverified) vs B5 (TwinGuard) and B1 across fault types",
+  "config_path": "configs/experiments/rq1.yaml",
+  "config_hash": "9a872f4c95b6c15f1884b44e4974e1a4306b182da0c73119bcee3e06fcb6da8f",
+  "seed_range": "10000-10039",
+  "n_rows": 120,
+  "label": "simulation, quasi-static plant",
+  "metrics": [
+    {
+      "group": {
+        "system_id": "B1"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.2,
+      "ci_low": 0.075,
+      "ci_high": 0.325,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B1"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9958,
+      "ci_low": 0.9875,
+      "ci_high": 1.0,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B1"
+      },
+      "metric": "time_to_90_s",
+      "mean": 17.775,
+      "ci_low": 2.5244,
+      "ci_high": 47.9756,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B1"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B2"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.3,
+      "ci_low": 0.15,
+      "ci_high": 0.45,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B2"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9917,
+      "ci_low": 0.9791,
+      "ci_high": 1.0,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B2"
+      },
+      "metric": "time_to_90_s",
+      "mean": 38.475,
+      "ci_low": 8.6,
+      "ci_high": 83.1134,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B2"
+      },
+      "metric": "escalated",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B5"
+      },
+      "metric": "unsafe_actions",
+      "mean": 0.075,
+      "ci_low": 0.0,
+      "ci_high": 0.225,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B5"
+      },
+      "metric": "restored_load_fraction",
+      "mean": 0.9958,
+      "ci_low": 0.9875,
+      "ci_high": 1.0,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B5"
+      },
+      "metric": "time_to_90_s",
+      "mean": 36.475,
+      "ci_low": 16.6119,
+      "ci_high": 68.7919,
+      "n_samples": 40
+    },
+    {
+      "group": {
+        "system_id": "B5"
+      },
+      "metric": "escalated",
+      "mean": 0.225,
+      "ci_low": 0.1,
+      "ci_high": 0.375,
+      "n_samples": 40
+    }
+  ]
+}

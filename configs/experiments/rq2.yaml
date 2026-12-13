@@ -1,0 +1,11 @@
+rq_id: "rq2"
+title: "Degradation across sensor and tool fault levels"
+seed_start: 10100
+n_seeds: 30
+systems: ["B1", "B2", "B5"]
+fault_levels: ["none", "low", "medium", "high"]
+proposer: "noisy"
+mismatch_scales: [1.0]
+robust_ks: [1]
+operator_delays_s: [60.0]
+horizon_s: 600.0

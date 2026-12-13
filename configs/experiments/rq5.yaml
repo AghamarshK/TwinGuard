@@ -1,0 +1,11 @@
+rq_id: "rq5"
+title: "Sensitivity to twin mismatch magnitude and robust sample count K"
+seed_start: 10400
+n_seeds: 25
+systems: ["B5"]
+fault_levels: ["medium"]
+proposer: "noisy"
+mismatch_scales: [0.0, 0.5, 1.0, 1.5]
+robust_ks: [1, 3]
+operator_delays_s: [60.0]
+horizon_s: 600.0

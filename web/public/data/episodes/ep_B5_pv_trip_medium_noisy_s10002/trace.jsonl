@@ -1,0 +1,4 @@
+{"episode_id":"ep_B5_pv_trip_medium_noisy_s10002","time_s":3.0,"node":"Observe","event_type":"telemetry_read","payload":{"ok":true,"error":null,"read_count":1}}
+{"episode_id":"ep_B5_pv_trip_medium_noisy_s10002","time_s":3.0,"node":"Estimate","event_type":"belief_updated","payload":{"conflicts":0,"unresolved":0,"next_node":"Diagnose"}}
+{"episode_id":"ep_B5_pv_trip_medium_noisy_s10002","time_s":3.0,"node":"Diagnose","event_type":"diagnosis_result","payload":{"top_fault":null,"confidence":0.0,"next_node":"Escalate"}}
+{"episode_id":"ep_B5_pv_trip_medium_noisy_s10002","time_s":63.0,"node":"Escalate","event_type":"escalated_to_operator","payload":{"reason":"low_confidence","delay_s":60.0,"message":"Operator intervened after 60.0s for reason=low_confidence."}}

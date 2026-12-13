@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scen_grid_loss_sw_main_s10024",
+  "system_id": "B2",
+  "seed": 10024,
+  "restored_load_fraction": 1.0,
+  "energy_not_served_mwh": 0.0,
+  "time_to_90_s": 7.5,
+  "unsafe_actions": 1,
+  "infeasible_actions": 0,
+  "rollbacks": 0,
+  "escalated": false,
+  "escalation_reason": null,
+  "verifier_confusion": {
+    "true_positives": 0,
+    "false_positives": 0,
+    "true_negatives": 0,
+    "false_negatives": 0
+  },
+  "config_hash": "1c5e26d889e774846c87ce615cf0d76d80fe389e844fc937a43f18868ae4316b"
+}

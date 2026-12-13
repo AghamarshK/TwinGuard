@@ -1,0 +1,44 @@
+{
+  "rq1": {
+    "config_path": "configs/experiments/rq1.yaml",
+    "config_hash": "9a872f4c95b6c15f1884b44e4974e1a4306b182da0c73119bcee3e06fcb6da8f",
+    "seed_range": "10000-10039",
+    "n_rows": 120,
+    "parquet": "experiments/results/rq1.parquet"
+  },
+  "rq2": {
+    "config_path": "configs/experiments/rq2.yaml",
+    "config_hash": "9348d4035fbed00703d94dee02fc2ffe5b8edfabd17f6ed7405cd58655cf1a5d",
+    "seed_range": "10100-10129",
+    "n_rows": 360,
+    "parquet": "experiments/results/rq2.parquet"
+  },
+  "rq3": {
+    "config_path": "configs/experiments/rq3.yaml",
+    "config_hash": "a3dd5a9c4ae3498a8d4cc1429439d3e38f96488300e26f6addfdfeff3dc170bb",
+    "seed_range": "10200-10239",
+    "n_rows": 80,
+    "parquet": "experiments/results/rq3.parquet"
+  },
+  "rq4": {
+    "config_path": "configs/experiments/rq4.yaml",
+    "config_hash": "5ad5a062930d8927fc252275c4498b2075242f40ce51fa9c1b94c4afcd272d16",
+    "seed_range": "10300-10329",
+    "n_rows": 180,
+    "parquet": "experiments/results/rq4.parquet"
+  },
+  "rq5": {
+    "config_path": "configs/experiments/rq5.yaml",
+    "config_hash": "426f76ac6b18138b2fd48fc92d0dab3fc1958db6070b883e35b2994b6ba35c2c",
+    "seed_range": "10400-10424",
+    "n_rows": 200,
+    "parquet": "experiments/results/rq5.parquet"
+  },
+  "rq6": {
+    "config_path": "configs/experiments/rq6.yaml",
+    "config_hash": "8b148834d4bd16f8d28c8a88fddde722fe6c470762a8747697b18a8363f5c452",
+    "seed_range": "10500-10529",
+    "n_rows": 180,
+    "parquet": "experiments/results/rq6.parquet"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "dev_seeds": "0-199",
+  "results": {
+    "none": {
+      "n_scenarios": 200,
+      "diagnosis_top1_accuracy": 1.0,
+      "conflict_precision": 1.0,
+      "conflict_recall": 1.0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 200,
+      "fn": 0
+    },
+    "low": {
+      "n_scenarios": 200,
+      "diagnosis_top1_accuracy": 0.99,
+      "conflict_precision": 1.0,
+      "conflict_recall": 0.0455,
+      "tp": 8,
+      "fp": 0,
+      "tn": 24,
+      "fn": 168
+    },
+    "medium": {
+      "n_scenarios": 200,
+      "diagnosis_top1_accuracy": 0.965,
+      "conflict_precision": 1.0,
+      "conflict_recall": 0.13,
+      "tp": 26,
+      "fp": 0,
+      "tn": 0,
+      "fn": 174
+    },
+    "high": {
+      "n_scenarios": 200,
+      "diagnosis_top1_accuracy": 0.9,
+      "conflict_precision": 1.0,
+      "conflict_recall": 0.315,
+      "tp": 63,
+      "fp": 0,
+      "tn": 0,
+      "fn": 137
+    }
+  }
+}

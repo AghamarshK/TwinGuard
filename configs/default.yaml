@@ -1,0 +1,27 @@
+# Default TwinGuard Phase 0 configuration example.
+# Used by tests and as a template for scenario and experiment configs.
+experiment_name: "default_dev"
+scenario_seed: 42
+system_id: "B5"
+horizon_s: 600.0
+max_rereads: 3
+min_diagnosis_confidence: 0.5
+max_proposals: 3
+max_retries_per_step: 2
+operator_delay_s: 60.0
+
+ablation:
+  use_verifier: true
+  use_checkpoints: true
+  allow_escalation: true
+  robust_k: 1
+  mismatch_scale: 1.0
+
+limits:
+  v_min_pu: 0.95
+  v_max_pu: 1.05
+  thermal_max_pct: 100.0
+  soc_min: 0.10
+  soc_max: 0.90
+  gfm_rating_mva: 2.0
+  protection_current_pu: 1.5
